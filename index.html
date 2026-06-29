@@ -19,10 +19,9 @@
         <header>
             <nav>
                 <img src="./images/logo/Booki.png" alt="Logo de Booki">
-
                 <ul class="nav-links">
-                    <li><a href="#">Hébergements</a></li>
-                    <li><a href="#">Activités</a></li>
+                    <li><a href="#hebergements">Hébergements</a></li>
+                    <li><a href="#activites">Activités</a></li>
                 </ul>
             </nav>
         </header>
@@ -34,7 +33,8 @@
                     <form class="search-form" action="#" method="get">
                         <i class="fa-solid fa-location-dot"></i>
                         <input type="search" id="search-input" name="search" placeholder="Marseille, France">
-                        <button type="submit">
+                        <!--Changement du type submit en button pour respecter la note de synthèse, partie recherche non fonctionnelle-->
+                        <button type="button">
                             <span class="desktop-text">Rechercher</span>
                             <i class="fa-solid fa-magnifying-glass mobile-icon"></i>
                         </button>
@@ -42,16 +42,16 @@
                     <h2 class="Filter">Filtres</h2>
                     <ul class="filter-list">
                         <li><a href="#"><i class="fa-solid fa-money-bill-wave"></i> Economique</a></li>
-                        <li><a href="#"><i class="fa-solid fa-users"></i> Familial</a></li>
+                        <li><a href="#"><i class="fa-solid fa-child"></i> Familial</a></li>
                         <li><a href="#"><i class="fa-solid fa-heart"></i> Romantique</a></li>
-                        <li><a href="#"><i class="fa-solid fa-crown"></i> Nos pépites</a></li>
+                        <li><a href="#"><i class="fa-solid fa-fire"></i> Nos pépites</a></li>
                     </ul>
                     <p class="infos"><i class="fa-solid fa-info-circle"></i> Plus de 500 logements sont disponibles dans
                         cette ville</p>
                 </div>
             </section>
 
-            <section class="hebergements">
+            <section class="hebergements" id="hebergements">
                 <div class="hebergements-title">
                     <h2 class="section-title">Hébergemments à Marseille</h2>
                 </div>
@@ -171,6 +171,7 @@
                         </article>
                     </a>
                     <a href="#" class="btn-more">Afficher plus</a>
+                </div>
             </section>
 
             <section class="populaires">
@@ -241,9 +242,82 @@
                     </a>
                 </div>
             </section>
+
+            <section class="activites" id="activites">
+                <div class="activite-title">
+                    <h2 class="section-title">Activités à Marseille</h2>
+                </div>
+                <div class="activite-cards">
+                    <a href="#">
+                        <article class="card">
+                            <img src="./images/activites/reno-laithienne.jpg" alt="Image d'une activité">
+                            <div class="card-content">
+                                <div class="card-txt">
+                                    <h3 class="card-title">Vieux-Port</h3>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                    <a href="#">
+                        <article class="card">
+                            <img src="./images/activites/paul-hermann.jpg" alt="Image d'une activité">
+                            <div class="card-content">
+                                <div class="card-txt">
+                                    <h3 class="card-title">Fort de Pomègues</h3>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                    <a href="#">
+                        <article class="card">
+                            <img src="./images/activites/Kilyan-sockalingum.jpg" alt="Image d'une activité">
+                            <div class="card-content">
+                                <div class="card-txt">
+                                    <h3 class="card-title">Parc national des Calanques</h3>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                    <a href="#">
+                        <article class="card">
+                            <img src="./images/activites/florian-wehde.jpg" alt="Image d'une activité">
+                            <div class="card-content">
+                                <div class="card-txt">
+                                    <h3 class="card-title">Notre-Dame-de-la-Garde</h3>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+            </section>
         </main>
+
+        <footer>
+            <div class="footer-column">
+                <h3>À propos</h3>
+                <ul>
+                    <li><a href="#">Fonctionnement du site</a></li>
+                    <li><a href="#">Conditions générales</a></li>
+                    <li><a href="#">Données et confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Nos hébergements</h3>
+                <ul>
+                    <li><a href="#">Charte de qualité</a></li>
+                    <li><a href="#">Proposer votre hôtel</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Nos Assistance</h3>
+                <ul>
+                    <li><a href="#">Centre d'aide</a></li>
+                    <li><a href="#">Nous contacter</a></li>
+                </ul>
+            </div>
+        </footer>
+
     </div>
-    <footer></footer>
 </body>
 
 </html>
