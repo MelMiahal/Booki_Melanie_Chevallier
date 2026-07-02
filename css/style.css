@@ -16,6 +16,8 @@
 body {
     display: flex;
     justify-content: center;
+    margin: 0;
+    padding: 0;
 }
 
 .main-container {
@@ -63,7 +65,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 10px;
+    margin-top: 17px;
 }
 header img {
     width: 65px;
@@ -337,7 +339,35 @@ header img {
     margin-bottom: 4px;
 }
 
-/****** Hero container ***********/
+/****** footer ***********/
+.footer {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #f2f2f2 ;
+}
+.footer-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-column {
+    width: 100%;
+    height: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+    
+}
+.footer-column ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.footer-column li {
+    margin-bottom: 10px;
+}
+
+
 
 
 /* Le code ci-dessous correspond à la version responsive uniquement */
