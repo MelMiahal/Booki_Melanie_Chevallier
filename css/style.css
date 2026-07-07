@@ -560,6 +560,7 @@ header img {
     }
     .search-form .search-icon-container {
         font-size: 18px;
+        border-radius: 15px 0 0 15px;
     }
     .filter {
         display: flex;
@@ -709,7 +710,6 @@ header img {
         flex-direction: column;
         width: 100%;
         height: auto;
-
     }
     .activite-cards .card img {
         width: 100%;
