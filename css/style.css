@@ -402,17 +402,19 @@ header img {
 
     .populaires {
         width: 100%;
-        margin-top: 50px;
+        margin-top: 30px;
     }
 
     .populaires-cards {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
+    
     }
 
     .populaires-cards a {
-        width: 30%;
+        display: block;
+        width: calc((100% - 40px) / 3);
     }
 
     .populaires-cards .card-title {
