@@ -64,27 +64,42 @@ a {
 header {
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 0px;
+    padding-bottom: 0px;
+}
+
+.logo-container {
+    width: 161.09px;
+    height: 79px;
+    display: flex;
     align-items: center;
-    margin-top: 17px;
-    padding-bottom: 17px;
+    justify-content: center;
+    margin-left: -50px;
+    box-sizing: border-box;
 }
-header img {
-   width: 65px;
+
+.logo-container img {
+    width: 65px;
+    height: auto;
 }
+
 .nav-links {
     list-style: none;
     display: flex;
     margin: 0;
     padding: 0;
 }
+
 .nav-links li a {
     text-decoration: none;
     color: black;
-    margin: 0 20px;
-    padding: 15px 20px;
+    padding: 16px 20px 3px 20px;
     border-top: 3px solid transparent;
-    transition:0.3s;
+    display: inline-block;
+    transition: 0.3s;
 }
+
 .nav-links li a:hover {
     color: var(--main-color);
     border-top: 3px solid var(--main-color);
@@ -94,26 +109,45 @@ header img {
 .hero-content {
     display: flex;
     flex-direction: column;
-    gap: 10px;
     margin-top: 30px;
 }
+
+.hero-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 35px;
+}
+
 .hero-title {
+    font-size: 22px;
+    line-height: 141%;
     margin: 0;
 }
+
 .hero-subtitle {
-    margin: 0 0 30px 0;
-    font-size: 16px;
     color: #000000;
+    margin: 0;
 }
+
+/****** Search ***********/
+.search-container {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+}
+
 .search-form {
     display: flex;
-    height: 53px;
-    width: fit-content;
+    height: 49px;
+    width: 377px;
     border: 1px solid #F2F2F2;
     border-radius: 15px;
     overflow: hidden;
 }
-.search-icon-container, .search-icon-container i{
+
+.search-icon-container,
+.search-icon-container i {
     background-color: #F2F2F2;
     width: 50px;
     display: flex;
@@ -121,13 +155,20 @@ header img {
     align-items: center;
     color: #000000;
 }
-.search-input, .search-input::placeholder {
+
+.search-input,
+.search-input::placeholder {
     border: none;
     background-color: white;
-    color: black;
-    padding: 15px;
+    color: #000000;
+    font-size: 18px;
     font-weight: bold;
+    padding: 0 0 0 8px;
+    text-align: center;
+    flex: 1;
+    min-width: 0;
 }
+
 .search-form button {
     background-color: var(--main-color);
     color: #ffffff;
@@ -135,20 +176,32 @@ header img {
     cursor: pointer;
     font-weight: bold;
     padding: 0px 20px;
+    font-size: 18px;
 }
-.mobile-icon { display: none;}
-.desktop-text { display: inline;}
+
+.mobile-icon {
+    display: none;
+}
+
+.desktop-text {
+    display: inline;
+}
 
 /****** filters ***********/
 .filter {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    margin-top: 25px;
+    margin-top: 30px;
+
 }
+
 .filter h2 {
+    margin: 0;
     margin-right: 20px;
+    font-size: 18px;
 }
+
 .filter-list {
     display: flex;
     gap: 15px;
@@ -156,32 +209,54 @@ header img {
     margin: 0;
     padding: 0;
 }
+
 .filter-list li a {
-    display:flex;
+    display: flex;
     align-items: center;
-    padding: 10px 20px;
+    height: 50px;
+    padding: 0 19px;
     border: 2px solid #D9D9D9;
     border-radius: 25px;
     text-decoration: none;
     color: black;
     font-weight: bold;
+    font-size: 17px;
     gap: 10px;
+    box-sizing: border-box;
 }
+
+.filter-list li a i {
+    color: var(--main-color);
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.filter-list li a i::before {
+    max-width: 22px;
+    max-height: 22px;
+}
+
 .filter-list li a:hover {
     background-color: #deebff;
     transition: background-color 0.3s;
 }
+
 .infos {
     display: flex;
     align-items: center;
     gap: 10px;
     width: 100%;
-    margin: 20px 0 30px 0;
+    margin: 30px 0 30px 0;
 }
+
 .infos i {
-    display:inline-flex;
+    display: inline-flex;
     justify-content: center;
-    align-items: center;   
+    align-items: center;
     width: 24px;
     height: 24px;
     border: 1px solid #D9D9D9;
@@ -189,6 +264,7 @@ header img {
     color: var(--main-color);
     font-size: 12px;
 }
+
 /****** Hebergements And Populaires ***********/
 .hebergements-and-populaires {
     display: flex;
@@ -206,19 +282,25 @@ header img {
 
 /****** Hebergements ***********/
 .hebergements {
-    width: 65%;
+    width: 100%;
 }
+
 .hebergements-title {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 30px;
 }
+
 .hebergements-cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
     gap: 30px;
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
 }
+
 .hebergements-cards .card {
     padding: 5px;
     display: flex;
@@ -227,34 +309,62 @@ header img {
     box-sizing: border-box;
     border-radius: 20px;
 }
+
 .hebergements-cards img {
     width: 100%;
-    height: 116px;
+    height: 124px;
     object-fit: cover;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
 }
+
 .hebergements-cards .card-content {
-    padding: 15px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
+
+.hebergements-cards .card-txt {
+    padding: 8px;
+    box-sizing: border-box;
+}
+
 .hebergements-cards .card-title {
+    font-size: 16px;
+    padding-bottom: 6px;
     margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .hebergements-cards .card-subtitle {
+    font-size: 14px;
+    padding-bottom: 2px;
     margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
+
 .hebergements-cards .card-rating {
+    font-size: 14px;
+    padding-top: 2%;
     margin: 0;
 }
-.btn-more {
-    font-weight: bold;
-    display: inline-block;
-    margin-bottom: 0;
+
+.card-rating i {
+    font-size: inherit;
 }
+
+.btn-more {
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 30px;
+    font-size: 18px;
+}
+
 /****** Populaires ***********/
 .populaires {
     width: 32%;
@@ -307,19 +417,22 @@ header img {
     margin-bottom: 0;
     padding: 30px 30px 0 30px;
 }
+
 .activite-title {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     margin-bottom: 30px;
 }
+
 .activite-cards {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     gap: 30px;
-    
+
 }
+
 .activite-cards .card {
     width: 285px;
     display: flex;
@@ -328,11 +441,13 @@ header img {
     overflow: hidden;
     padding: 0;
 }
+
 .activite-cards .card img {
     width: 100%;
     height: 380px;
     object-fit: cover;
 }
+
 .activite-cards .card-content {
     padding-left: 15px;
     padding-top: 10px;
@@ -342,38 +457,44 @@ header img {
     box-sizing: border-box;
     gap: 10px;
 }
+
 .activite-cards .card-title {
     justify-content: center;
     margin-top: 10px;
     margin-bottom: 20px;
+    margin-left: 5px;
 }
 
 /****** footer ***********/
 .footer {
     margin-top: 50px;
-    padding: 20px 30px;
+    padding: 0px 30px;
     display: flex;
     justify-content: space-between;
-    background-color: #f2f2f2 ;
+    background-color: #f2f2f2;
 }
+
 .footer-title {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+
 .footer-column {
+    overflow: hidden;
     width: 100%;
     height: auto;
-    padding: 0 15px;
-    
 }
+
 .footer-column ul {
     list-style: none;
     margin: 0;
     padding: 0;
 }
+
 .footer-column li {
     margin-bottom: 15px;
+    font-size: 16px;
 }
 
 
@@ -384,6 +505,13 @@ header img {
 /****** Media queries ***********/
 /* Medium devices (tablets, less/equal than 1024px) */
 @media (max-width: 1024px) {
+    .filter {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
     .hebergements-and-populaires {
         flex-direction: column;
     }
@@ -391,11 +519,13 @@ header img {
     .hebergements {
         width: 100%;
     }
+
     .hebergements-cards {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 15px;
+        gap: 20px;
     }
+
     .hebergements-cards .card {
         margin: 0;
     }
@@ -409,7 +539,7 @@ header img {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-    
+
     }
 
     .populaires-cards a {
@@ -424,34 +554,41 @@ header img {
     .populaires-cards .card-subtitle {
         font-size: 13px;
     }
+
     .activite {
         margin-top: 20px;
         margin-bottom: 20px;
     }
+
     .activite-cards {
         display: flex;
         justify-content: space-between;
-        gap: 15px;
-        padding: 0 15px;
+        gap: 30px;
+        padding: 0;
+        width: 100%;
     }
+
     .activite-cards a {
-        width: 25%;
+        flex: 1;
         display: flex;
         flex-direction: column;
         text-decoration: none;
         margin-bottom: 20px;
     }
+
     .activite-cards .card {
         width: 100%;
         height: auto;
         overflow: hidden;
         border-radius: 20px;
     }
+
     .activite-cards .card img {
         width: 100%;
-        height: 200px;
+        height: 202px;
         object-fit: cover;
     }
+
     .activite-cards .card-title {
         min-height: 2rem;
         margin-top: 8px;
@@ -465,9 +602,11 @@ header img {
     .main-container {
         padding: 0;
     }
+
     body {
         display: block;
     }
+
     header {
         display: flex;
         flex-direction: column;
@@ -475,23 +614,28 @@ header img {
         margin-top: 0;
         padding-bottom: 0;
     }
+
     header img {
         margin-top: 20px;
         margin-bottom: 20px;
     }
+
     header nav {
         width: 100%;
     }
+
     .nav-links {
         display: flex;
         width: 100%;
         margin: 0;
         padding: 0;
     }
+
     .nav-links li {
         width: 50%;
         text-align: center;
     }
+
     .nav-links li a {
         display: block;
         width: 100%;
@@ -500,14 +644,17 @@ header img {
         border-top: none;
         border-bottom: 3px solid #F2F2F2;
     }
+
     .nav-links li a:hover {
         color: inherit;
         border-top: none;
     }
+
     .nav-links li a:active {
         color: var(--main-color);
         border-bottom: 3px solid var(--main-color);
     }
+
     .hero-content {
         display: flex;
         flex-direction: column;
@@ -515,33 +662,44 @@ header img {
         margin-top: 30px;
         padding-bottom: 15px;
     }
-    .hero-title, .hero-subtitle {
-        padding-left: 20px;
-        padding-right: 20px;
+
+    .hero-title,
+    .hero-subtitle {
+        padding: 0 20px;
     }
+
     .hero-title {
         font-size: 22px;
         line-height: 1.2;
     }
+
     .desktop-text {
         display: none;
     }
+
+    .search-container {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0 20px;
+    }
+
     .search-form {
         display: flex;
         max-width: 100%;
-        margin: 0 20px;
         border: 1px solid #f2f2f2;
         border-radius: 15px;
         overflow: visible;
     }
+
     .search-form input {
         flex-grow: 1;
         font-size: 18px;
         font-weight: bold;
         padding: 15px;
         border: none;
-    
+
     }
+
     .search-form button {
         display: flex;
         align-items: center;
@@ -553,46 +711,58 @@ header img {
         border: none;
         box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.35);
     }
+
     .mobile-icon {
         display: inline-block;
         color: #ffffff;
         font-size: 16px;
     }
+
     .search-form .search-icon-container {
         font-size: 18px;
         border-radius: 15px 0 0 15px;
     }
+
     .filter {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        margin: 25px 20px 15px 20px;
+        gap: 15px;
+        margin: 20px 20px 15px 20px;
     }
+
     .filter h2 {
         font-size: 19px;
-        margin: 0 0 15px 0;
     }
+
     .filter-list {
         display: flex;
         flex-wrap: wrap;
         gap: 10px;
         width: 100%;
-        padding: 0;
-        margin: 0;
+        justify-content: space-between;
         list-style-type: none;
     }
-    .filter-list li{ 
+
+    .filter-list li {
         width: calc(50% - 5px);
         box-sizing: border-box;
+        padding: 5px 0px;
     }
+
     .filter-list li a {
-        width: 100%;
         display: flex;
-        box-sizing: border-box;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 10px;
+        gap: 10px;
     }
+
     .filter-list li a i {
         font-size: 18px;
+        padding: 0;
     }
+
     .infos {
         display: flex;
         align-items: center;
@@ -612,75 +782,125 @@ header img {
         border-radius: 50%;
         font-size: 12px;
     }
+
     .hebergements-and-populaires {
         display: flex;
         flex-direction: column-reverse;
     }
+
     .hebergements-and-populaires section {
         border-radius: 0;
         padding: 20px 20px;
     }
-    .hebergements-cards .card-title, 
+
+    .hebergements-cards .card-title,
     .populaires-cards .card-title {
-        font-size: 18px;
+        font-size: 16px;
+        display: block;
         margin-bottom: 0;
     }
+
     .hebergements-cards .card-subtitle,
     .populaires-cards .card-subtitle {
-        font-size: 16px;
+        font-size: 14px;
+        padding-bottom: 2px;
+        display: block;
     }
-    .hebergements-cards .card-content,
+
     .populaires-cards .card-content {
         padding-top: 10px;
         padding-bottom: 5px;
         padding-left: 15px;
         padding-right: 15px;
     }
+
     .populaires {
         width: 100%;
         margin-top: 15px;
+        overflow: hidden;
+        box-sizing: border-box;
+        padding: 0 20px;
     }
+
+    .populaires-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
     .populaires-cards {
         display: flex;
         flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        box-sizing: border-box;
     }
+
     .populaires-cards a {
         display: block;
         width: 100%;
     }
+
     .populaires-cards .card {
         width: 100%;
-        margin-top: 15px;
+        margin-top: 0;
+        box-sizing: border-box;
     }
+
+    .populaires-cards .card-rating {
+        font-size: 12px;
+    }
+
     .hebergements {
         width: 100%;
         margin-top: 20px;
     }
+
     section.hebergements {
         background-color: transparent;
         padding: 0;
     }
+
     .hebergements-title {
         margin-left: 20px;
         margin-bottom: 0;
     }
+
     .hebergements-cards {
         display: flex;
         flex-direction: column;
         gap: 5px;
     }
+
     .hebergements-cards .card {
         width: calc(100% - 40px);
-        margin-left: 20px;
-        margin-right: 20px;
-        margin-top: 15px;
+        max-width: 335px;
+        height: 207px;
+        margin: 15px auto 0 auto;
+        overflow: hidden;
+        position: relative;
+        box-sizing: border-box;
     }
+
+    .hebergements-cards .card-txt {
+        width: 100%;
+        height: 64px;
+        margin: 0;
+        padding: 10px 15px;
+        display: block;
+    }
+
     .hebergements-cards .card img {
         width: 100%;
         height: 124px;
         object-fit: cover;
         border-radius: 20px 20px 0 0;
+        display: block;
     }
+
+    .hebergements-cards .card-rating i {
+        font-size: 14px;
+    }
+
     .btn-more {
         display: inline-block;
         margin-left: 20px;
@@ -688,50 +908,64 @@ header img {
         margin-bottom: 30px;
         font-size: 18px;
     }
+
     .activite {
         padding: 30px 20px;
     }
+
+    .activite-title {
+        margin-bottom: 30px;
+    }
+
     .activite-cards {
         display: flex;
         flex-direction: column;
         gap: 15px;
     }
+
     .activite-cards a {
         display: block;
         width: 100%;
         margin: 0;
     }
+
     .activite-cards .card-content {
-        width: 100%;
-        padding: 15px;
+        padding: 10px;
     }
+
     .activite-cards .card {
         display: flex;
         flex-direction: column;
         width: 100%;
         height: auto;
     }
+
     .activite-cards .card img {
         width: 100%;
-        height: 165px;
+        height: 140px;
         object-fit: cover;
     }
-    .activite-title {
-        margin-left: 20px;
-        margin-bottom: 30px;
+
+    .activite-cards .card-title {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
     }
+
     .footer {
         display: flex;
         flex-direction: column;
         gap: 30px;
         padding: 30px 20px;
     }
+
     .footer-column {
         display: flex;
         flex-direction: column;
         width: 100%;
         gap: 10px;
     }
+
     .footer-column h3 {
         margin: 0;
     }
