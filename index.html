@@ -36,12 +36,12 @@
                     </div>
                     <div class="search-container">
                         <form class="search-form" action="#" method="get">
+                            <label for="search-input" class="sr-only">Recherche"</label>
                             <span class="search-icon-container">
                                 <i class="fa-solid fa-location-dot"></i>
                             </span>
-                            <input type="search" id="search-input" name="search" placeholder="Marseille, France"
-                                class="search-input">
-                            <button type="button">
+                            <input type="search" id="search-input" name="search" placeholder="Marseille, France" class="search-input">
+                            <button type="submit">
                                 <span class="desktop-text">Rechercher</span>
                                 <i class="fa-solid fa-magnifying-glass mobile-icon"></i>
                             </button>
@@ -50,7 +50,7 @@
                 </div>
             </section>
             <section class="filter">
-                <h2 class="filter">Filtres</h2>
+                <h2 class="filter-title">Filtres</h2>
                 <ul class="filter-list">
                     <li><a href="#"><i class="fa-solid fa-money-bill-wave"></i>Économique</a></li>
                     <li><a href="#"><i class="fa-solid fa-child"></i>Familial</a></li>
@@ -304,6 +304,7 @@
         </main>
         <footer>
             <section class="footer" id="footer">
+                <h2 class="sr-only"> Informations complémentaires</h2>
                 <div class="footer-column">
                     <h3>À propos</h3>
                     <ul>
